@@ -1,5 +1,147 @@
-body{
-    background-color: #1e1e1e;
-    color: #ffffff;
-    font-family: 'Arial', sans-serif;
+/* Nettoyage de base */
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* La barre de navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Espace entre le nom et les liens */
+    align-items: center; /* Aligne verticalement au centre */
+    padding: 20px 50px;
+    background-color: #f8f9fa; /* Couleur de fond très légère */
+    background: linear-gradient(to bottom, #ffffff, #e0f7fa);
+}
+
+/* Style du nom (Logo) */
+.logo {
+    color: #0037b6; /* Le bleu de votre image */
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Transformation de la liste à puces */
+.nav-links {
+    display: flex; /* Aligne les <li> horizontalement */
+    list-style: none; /* Supprime les points noirs */
+    margin: 0;
+    padding: 0;
+}
+
+/* Style des liens individuels */
+.nav-links li {
+    margin-left: 30px; /* Espace entre chaque mot */
+}
+
+.nav-links a {
+    text-decoration: none; /* Supprime le soulignement bleu */
+    color: #333; /* Couleur de texte sombre */
+    font-weight: bold;
+    transition: color 0.3s;
+
+    
+}
+
+/* Petit effet au survol */
+.nav-links a:hover {
+    color: #0037b6;
+    text-decoration: underline;
+    
+}
+
+/* Section d'accueil */
+.home-section {
+    text-align: left;
+    padding: 100px 20px;
+    background-color: #e0f7fa; /* Couleur de fond très légère */
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+}
+.home-section h3 {
+    font-size: 1.5rem;
+    color: #0037b6; /* Le bleu de votre image */
+    margin-bottom: 10px;
+}
+.home-section h1 {
+    text-align: left;
+    font-size: 3rem;
+    color: #000000; /* Le bleu de votre image */
+    margin: 20px 0;
+}
+.home-section h2 {
+    font-size: 1.5rem;
+    color: #0000009a; /* Le bleu de votre image */
+    margin-bottom: 30px;
+}
+.home-section p {
+    font-size: 1.1rem;
+    color: #0000009a;
+    margin: 0 auto 40px auto;
+    text-align: left;
+}
+.contact-button{
+    background: linear-gradient(to right, #0037b6, #029bed);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+.contact-button:hover {
+    background: linear-gradient(to right, #029bed, #0037b6);
+}
+.contact-button a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.download-button{
+    background-color: white;
+    color: #0037b6;
+    border: 2px solid #0037b6;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: background-color 0.3s;
+}
+.download-button:hover {
+    background-color: #0037b6;
+    color: white;
+    
+}
+.download-button a {
+    color: #0037b6;
+    text-decoration: none;
+    font-weight: bold;
+}
+.download-button:hover a {
+    color: white;
+}   
+.home-section ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: left;
+    gap: 20px; 
+    margin-top: 40px;
+}
+.home-section ul li a {
+    color: #333;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: color 0.3s;
+}
+.home-section ul li a:hover {
+    color: #0037b6;
+    text-decoration: underline;
+}
+.home-section ul div {
+    display: flex;
+    gap: 20px;
+    
 }

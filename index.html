@@ -7,11 +7,16 @@
     <link rel="stylesheet" href ="./assets/style.css">
 </head>
 <body>
-    <nav>
-        <div><h1>Elie ACACHA</h1></div>
-        <ul>
+    <nav class="navbar">
+        <div class="logo">
+            <h3>Elie ACACHA</h3>
+        </div>
+        <ul class="nav-links">
             <li><a href="#home">Accueil</a></li> 
             <li><a href="#about">À propos</a></li>
+            <li><a href="#competence">Compétences</a></li>
+            <li><a href="#Experience_professionnelle">Expérience professionnelle</a></li>
+            <li><a href="#Diplômes et formations">Formations</a></li>
             <li><a href="#projects">Projets</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
@@ -21,18 +26,22 @@
             <span></span>
         </button>
     </nav>
-    <section id="home">
+    <section id="home" class="home-section">
         <h3>Bonjour, je suis</h3>
         <h1>Elie ACACHA</h1>
         <h2>Informaticien passionné</h2>
         <p>Étudiant ingénieur en 2ème année à CESI, passionné par le développement web, les réseaux et la gestion de bases de données. Actuellement à la recherche d'un stage d'avril à juillet 2026.</p>
-        <button><a href="#contact">Contactez-moi</a></button>
-        <button><a href="./docs/CV_stage_Elie_ACACHA_data.pdf" download>Télécharger CV</a></button>
+        <button class="contact-button"><a href="#contact">Contactez-moi</a></button>
+        <button class="download-button"><a href="./docs/CV_stage_Elie_ACACHA_data.pdf" download>Télécharger CV</a></button>
         <ul>
             <li><a href="mailto:acachaelie@gmail.com">acachaelie@gmail.com</a></li>
             <li><a href="tel:+33681334580">+33 6 81 33 45 80</a></li>
-            <li><a href="https://www.linkedin.com/in/elie-acacha" target="_blank">LinkedIn</a></li>
-            <li><a href="https://github.com/elie-acacha" target="_blank">GitHub</a></li>
+            <div>
+                <li><a href="https://www.linkedin.com/in/elie-acacha" target="_blank">LinkedIn</a></li>
+                <li><a href="https://github.com/elie-acacha" target="_blank">GitHub</a></li>
+            </div>
+            
+
             <br>
         </ul>    
     </section>        
@@ -61,7 +70,7 @@
         </div>
 
     </section>
-    <section id="competence & projet">
+    <section id="competence">
         <div>
             <h2>Compétences techniques</h2>
             <div>
@@ -88,7 +97,7 @@
             
         </div>
 
-        <div>
+        <section id="projects">
             <h2>Projets</h2>
             <div>
                 <h3>Projet de développement web</h3>
@@ -131,9 +140,9 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </section>
     </section>
-    <section id="Expérience_professionnelle">
+    <section id="Experience_professionnelle">
        <div>
             <h2>Expérience professionnelle</h2>
             <div>
@@ -162,7 +171,7 @@
             </div>
        </div>
     </section>
-    <section id="Diplômes et formations ">
+    <section id="Diplômes et formations">
         <div>
             <h2>Diplômes et formations</h2>
             <div>
@@ -190,7 +199,7 @@
         </div>
 
     </section>
-    <section id="Me contacter">
+    <section id="contact">
         <div>
             <h2>Me contacter</h2>
             <p>N'hésitez pas à me contacter pour toutes questions, opportunités de stage ou projet.</p>
