@@ -13,6 +13,16 @@ body {
     background-color: #f8f9fa; /* Couleur de fond très légère */
     background: linear-gradient(to bottom, #ffffff, #e0f7fa);
 }
+.navbar button {
+    border: none;
+}
+.navbar button span{
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 5px 0;
+}
 
 /* Style du nom (Logo) */
 .logo {
@@ -130,7 +140,7 @@ body {
     gap: 20px; 
     margin-top: 40px;
 }
-.home-section ul li a {
+.home-section ul  {
     color: #333;
     text-decoration: none;
     font-size: 1.2rem;
@@ -144,4 +154,33 @@ body {
     display: flex;
     gap: 20px;
     
+}
+.home-section .profile-image {
+    margin-top: 50px;
+    background: linear-gradient(to right, #0037b6, #029bed);
+    display: block;
+    width: 50%;
+    height: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+    border-image: 50px;
+}
+
+
+.about-section {
+    background-color: #ffffff; /* Couleur de fond très légère */
+    background: linear-gradient(to bottom, #ffffff, #e0f7fa);
+}
+
+.about-section h2 {
+    text-align : center;
+    font-size: 2rem;
+    color: #0037b6; /* Le bleu de votre image */
+    margin-bottom: 50px;
+}
+.about-section p {
+    font-size: 1.1rem;
+    color: #0000009a;
+    margin: 0 auto 40px auto;
+    text-align: left;
 }
