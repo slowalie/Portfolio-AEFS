@@ -3,242 +3,400 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ACACHA-Elie</title>
-    <link rel="stylesheet" href ="./assets/style.css">
+    <title>Elie ACACHA | Portfolio Data & IA</title>
+    <meta name="description" content="Portfolio d'Elie ACACHA - Etudiant ingenieur en Data & Intelligence Artificielle">
+    <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="logo">
-            <h3>Elie ACACHA</h3>
-        </div>
-        <ul class="nav-links">
-            <li><a href="#home">Accueil</a></li> 
-            <li><a href="#about">À propos</a></li>
-            <li><a href="#competence">Compétences</a></li>
-            <li><a href="#Experience_professionnelle">Expérience professionnelle</a></li>
-            <li><a href="#Diplômes et formations">Formations</a></li>
-            <li><a href="#projects">Projets</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <button>
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-    </nav>
-    <section id="home" class="home-section">
-        <h3>Bonjour, je suis</h3>
-        <h1>Elie ACACHA</h1>
-        <h2>Informaticien passionné</h2>
-        <p>Étudiant ingénieur en 2ème année à CESI, passionné par le développement web, les réseaux et la gestion de bases de données. Actuellement à la recherche d'un stage d'avril à juillet 2026.</p>
-        <button class="contact-button"><a href="#contact">Contactez-moi</a></button>
-        <button class="download-button"><a href="./docs/CV_stage_Elie_ACACHA_data.pdf" download>Télécharger CV</a></button>
-        <ul>
-            <li><a href="mailto:acachaelie@gmail.com">acachaelie@gmail.com</a></li>
-            <li><a href="tel:+33681334580">+33 6 81 33 45 80</a></li>
-            <div>
-                <li class="linkedin">
-                    <a href="https://www.linkedin.com/in/elie-acacha" target="_blank">LinkedIn</a></li>
-                <li class="github">
-                    <a href="https://github.com/elie-acacha" target="_blank">GitHub</a></li>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-logo">Elie <span>ACACHA</span></a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Accueil</a></li>
+                <li><a href="#about" class="nav-link">A propos</a></li>
+                <li><a href="#skills" class="nav-link">Competences</a></li>
+                <li><a href="#projects" class="nav-link">Projets</a></li>
+                <li><a href="#education" class="nav-link">Formation</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Changer le theme">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <button class="burger" id="burger" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-            <br>
-        </ul>    
-        <div>
-            <img src="./docs/CV_stage_Elie_ACACHA_data_page-0001.jpg" alt="Photo de profil d'Elie ACACHA" class="profile-image">
-        </div>
-    </section>        
-        
-    <section id="about" class = "about-section">
-        <div>
-            <h2>À propos de moi</h2>
-            <p>Je suis un étudiant en informatique passionné par le développement web, les réseaux et la gestion de bases de données. J'aime relever des défis techniques et apprendre de nouvelles technologies pour améliorer mes compétences. Mon objectif est de contribuer à des projets innovants et de continuer à évoluer dans le domaine de l'informatique.</p>
-        </div>
-        <div class="div-1">
-            <div class="div-2">
-                <h3>Qualités personnelles</h3>
-                <ul>
-                    <li>Curieux et passionné par l'informatique</li>
-                    <li>Esprit d'équipe et bon communicant</li>
-                    <li>Capacité à résoudre des problèmes complexes</li>
-                    <li>Autonome et motivé pour apprendre de nouvelles technologies</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Langues</h3>
-                <div>
-                    <h3>Centre d'intérêt</h3>
+        </nav>
+    </header>
+
+    <!-- Hero / Accueil -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Bonjour, je suis</p>
+                <h1 class="hero-name">Elie ACACHA</h1>
+                <h2 class="hero-title">Etudiant Ingenieur Data & IA</h2>
+                
+                <p class="hero-description">Etudiant ingenieur en 2eme annee a CESI Villeurbanne, passionné par la Data Science, l'Intelligence Artificielle et le developpement logiciel. A la recherche d'un stage d'avril à juillet 2026.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Me contacter</a>
+                    <a href="docs/CV_stage_Elie_ACACHA_data.pdf" download class="btn btn-outline">Telecharger CV</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/elie-acacha" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/elie-acacha" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:acachaelie@gmail.com" aria-label="Email">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </a>
                 </div>
             </div>
+            <div class="hero-image">
+                <img src="assets/photo%20cv.jpeg" alt="Photo de Elie ACACHA" class="profile-photo">
+            </div>
         </div>
-
     </section>
-    <section id="competence">
-        <div>
-            <h2>Compétences techniques</h2>
-            <div>
-                <h3>Langages de programmation</h3>
-                <ul>
-                    <li>Python</li>
-                    <li>JavaScript</li>
-                    <li>HTML/CSS</li>
-                    <li>SQL</li>
-                </ul>
 
-            </div>
-            <div>
-                <h3>Outils</h3>
-                <ul>
-                    <li>Git/Github</li>
-                    <li>Flowgorithm</li>
-                    <li>Visual Studio Code</li>
-                    <li>Xampp</li>
-                    <li>Lamp</li>
-                    <li>PhpMyAdmin</li>
-                </ul>
-            </div>
-            
-        </div>
-
-        <section id="projects">
-            <h2>Projets</h2>
-            <div>
-                <h3>Projet de développement web</h3>
-                <div>
-                    <h4>Portfolio</h4>
-                    <p>Développement d'un site web de portfolio personnel pour présenter mes compétences, mes projets et mon parcours académique. Le site est conçu pour être responsive et facile à naviguer, avec une section dédiée à la présentation de mes projets et de mes compétences techniques.</p>
+    <!-- A propos -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">A propos de moi</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Je suis un etudiant ingenieur passionné par la Data Science et l'Intelligence Artificielle. Mon parcours m'a permis de développer des compétences solides en programmation, en analyse de données et en apprentissage automatique.</p>
+                    <p>Mon objectif est de contribuer à des projets innovants utilisant les données et l'IA pour resoudre des problèmes concrts, tout en continuant a evoluer dans ce domaine en constante evolution.</p>
                 </div>
-                <div>
-                    <h4>Site web alumni</h4>
-                    <p>Création d'un site web pour les anciens élèves de mon école, permettant aux utilisateurs de se connecter, de partager des nouvelles et de rester en contact. Le site comprend des fonctionnalités telles que la messagerie, les groupes d'intérêt et les événements à venir.</p> 
-                </div>
-            </div>
-            <div>
-                <h3>Projet de gestion de base de données</h3>
-                <ul>
-                    <li>Conception et implémentation d'une base de données pour gérer les informations des utilisateurs et des projets.</li>
-                    <li>Optimisation des requêtes pour améliorer les performances de la base de données.</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Projet réseau et systèmes</h3>
-                <p>Mise en place de l'infrastructure réseau et des systèmes pour assurer la connectivité, la sécurité et la performance des services informatiques. Le projet comprend la configuration des routeurs, des commutateurs et la gestion des protocoles réseau.</p>
-            </div>
-            <div>
-                <div>
-                    <h3>Projet système embarqués</h3>
-                    <div>
-                        <h4>Mise en place d'une station météo autonome</h4>
+                <div class="about-cards">
+                    <div class="about-card">
+                        <h3>Qualites</h3>
                         <ul>
-                            <li>Utilisation de capteurs pour collecter des données météorologiques telles que la température, la luminosité, l'humidité et la pression atmosphérique.</li>
-                            <li>Développement d'un microcontrôleur pour traiter les données collectées et les transmettre à une base de données locale.</li>    
+                            <li>Curieux et passionne par la technologie</li>
+                            <li>Esprit analytique et rigoureux</li>
+                            <li>Capacite a resoudre des problemes complexes</li>
+                            <li>Autonome et motive</li>
                         </ul>
                     </div>
-                    <div>
-                        <h4>Etablissement d'un système de coffre fort électronique</h4>
+                    <div class="about-card">
+                        <h3>Langues</h3>
                         <ul>
-                            <li>Conception d'un système de sécurité pour un coffre fort électronique utilisant des transistors.</li>
-                            <li>Implémentation d'un mécanisme de verrouillage et de déverrouillage basé sur un code d'accès logique.</li>
+                            <li>Francais - Langue maternelle</li>
+                            <li>Anglais - Niveau intermediaire</li>
+                        </ul>
+                    </div>
+                    <div class="about-card">
+                        <h3>Centres d'interet</h3>
+                        <ul>
+                            <li>Intelligence Artificielle & Machine Learning</li>
+                            <li>Analyse de donnees</li>
+                            <li>Developpement logiciel</li>
                         </ul>
                     </div>
                 </div>
             </div>
-        </section>
-    </section>
-    <section id="Experience_professionnelle">
-       <div>
-            <h2>Expérience professionnelle</h2>
-            <div>
-                <h3>Stage en développement web</h3>
-                <p>Stage de 3 mois chez [Nom de l'entreprise], où j'ai travaillé sur le développement d'une application web pour la gestion de projets. J'ai utilisé des technologies telles que HTML, CSS, JavaScript et SQL pour créer une interface utilisateur intuitive et une base de données efficace.</p>
-            </div>
-            <div>
-                <h3>assistant événementiel</h3> 
-                <p>Gestion d'évéenements et support logistique pour divers manivestation.</p>
-                <ul>
-                    <li>Confection et montage de matériels décoratifs.</li>
-                    <li>Gestion des stocks.</li>
-                    <li>intervention sur site (entreprises, domicile, salles de réception).</li>
-                    <li>
-                    <li>Assistant Community Manager</li>
-                    <li>Photographie et publication sur les réseaux sociaux.</li>                  
-                </ul>
-            </div>
-            <div>
-                <h3>Assistant magasinier </h3>
-                <p>Gestion des stocks de produits pharmaceutiques et organisation de du magasin</p>
-                <ul>
-                    <li>Gestion des stocks de produits sur le logiciel Pharmaxiel</li>
-                    <li>Aide à leur exposition et rangement</li>
-                </ul>
-            </div>
-       </div>
-    </section>
-    <section id="Diplômes et formations">
-        <div>
-            <h2>Diplômes et formations</h2>
-            <div>
-                <h3>Diplôme d'ingénieur en informatique</h3>
-                <p>En cours d'obtention à CESI, avec une spécialisation en développement web, réseaux et gestion de bases de données. Le programme comprend des cours théoriques et pratiques, ainsi que des projets de groupe pour développer des compétences techniques et collaboratives.</p>
-                <p>CESI Villeurbanne</p>
-                <p>Depuis septembre 2024</p>
-                <p>Villeurbanne, France</p>
-                <p>Formation d'ingénieur en informatique</p>
-                <ul>
-                    <li>Classe préparatoire intégrée 1ère année</li>
-                    <li>Classe préparatoire intégrée 2ème année (en cours)</li>
-                </ul>
-            </div>
-            <div>
-                <h3>Baccalauréat scientifique</h3>
-                <p>GS Sigma</p>
-                <p>De septembre 2023 à juillet 2024</p>
-                <p>Lomé (Togo)</p>
-                <p>Obtenu avec mention, avec une spécialisation en mathématiques et sciences physiques. Ce diplôme m'a permis d'acquérir une solide base de connaissances scientifiques et analytiques, ainsi que des compétences en résolution de problèmes.</p>
-                <ul>
-                    <li>Mention : Assez Bien</li>
-                </ul>
-            </div>
         </div>
+    </section>
 
-    </section>
-    <section id="contact">
-        <div>
-            <h2>Me contacter</h2>
-            <p>N'hésitez pas à me contacter pour toutes questions, opportunités de stage ou projet.</p>
-        </div>
-        <div>
-            <div>
-                <h3>Informations de contact</h3>
-                <ul>
-                    <li>Email : <a href="mailto:acachaelie@gmail.com">acachaelie@gmail.com</a></li>
-                    <li>Téléphone : <a href="tel:+33681334580">+33 6 81 33 45 80</a></li>
-                    <li>LinkedIn : <a href="https://www.linkedin.com/in/elie-acacha" target="_blank">https://www.linkedin.com/in/elie-acacha</a></li>
-                    <li>Localisation : Villeurbanne, France</li>
-                </ul>
+    <!-- Competences -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Competences techniques</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Langages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML / CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Data & IA</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Matplotlib</span>
+                        <span class="skill-tag">Data Visualization</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Bases de donnees</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">PhpMyAdmin</span>
+                        <span class="skill-tag">Conception BDD</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Outils & Environnements</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git / GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Jupyter Notebook</span>
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Reseaux & Systemes</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TCP/IP</span>
+                        <span class="skill-tag">Configuration routeurs</span>
+                        <span class="skill-tag">Administration systeme</span>
+                    </div>
+                </div>
             </div>
-            <div>
-                <h3>Formulaire de contact</h3>
-                <form action="mailto:acachaelie@gmail.com" method="post" enctype="text/plain">
-                    <label for="name">Nom :</label>
-                    <input type="text" id="name" name="name" required>
-                    <br>
-                    <label for="email">Email :</label>
-                    <input type="email" id="email" name="email" required>
-                    <br>
-                    <label for="message">Message :</label>
-                    <textarea id="message" name="message" rows="5" required></textarea>
-                    <br>
-                    <button type="submit">Envoyer le message</button>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projets</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                        <a href="https://github.com/elie-acacha" target="_blank" rel="noopener" aria-label="Voir sur GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                    <h3>Portfolio Personnel</h3>
+                    <p>Site web responsive pour presenter mes competences, projets et parcours. Design moderne avec mode sombre/clair.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                        <a href="https://github.com/elie-acacha" target="_blank" rel="noopener" aria-label="Voir sur GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                        </a>
+                    </div>
+                    <h3>Site Web Alumni</h3>
+                    <p>Plateforme communautaire pour les anciens eleves avec messagerie, groupes d'interet et gestion d'evenements.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>SQL</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3>Gestion de Base de Donnees</h3>
+                    <p>Conception et implementation d'une base de donnees optimisee pour gerer les informations utilisateurs et projets.</p>
+                    <div class="project-tags">
+                        <span>SQL</span>
+                        <span>MySQL</span>
+                        <span>PhpMyAdmin</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3>Station Meteo Autonome</h3>
+                    <p>Systeme embarque collectant des donnees meteorologiques (temperature, humidite, pression) via capteurs et microcontroleur.</p>
+                    <div class="project-tags">
+                        <span>C/C++</span>
+                        <span>Arduino</span>
+                        <span>Capteurs</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3>Coffre-Fort Electronique</h3>
+                    <p>Systeme de securite electronique avec mecanisme de verrouillage base sur un code d'acces logique a transistors.</p>
+                    <div class="project-tags">
+                        <span>Electronique</span>
+                        <span>Logique</span>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                    </div>
+                    <h3>Infrastructure Reseau</h3>
+                    <p>Configuration de l'infrastructure reseau : routeurs, commutateurs, protocoles, pour assurer connectivite et securite.</p>
+                    <div class="project-tags">
+                        <span>Reseau</span>
+                        <span>TCP/IP</span>
+                        <span>Cisco</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formation -->
+    <section id="education" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Formation</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Depuis septembre 2024</span>
+                        <h3>Diplome d'Ingenieur en Informatique</h3>
+                        <p class="timeline-place">CESI - Villeurbanne, France</p>
+                        <p>Formation d'ingenieur en informatique avec specialisation en developpement, reseaux et gestion de bases de donnees.</p>
+                        <ul>
+                            <li>Classe preparatoire integree 1ere annee</li>
+                            <li>Classe preparatoire integree 2eme annee (en cours)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Sept 2023 - Juil 2024</span>
+                        <h3>Baccalaureat Scientifique</h3>
+                        <p class="timeline-place">GS Sigma - Lome, Togo</p>
+                        <p>Baccalaureat scientifique obtenu avec mention Assez Bien, specialisation en mathematiques et sciences physiques.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 60px;">Experience Professionnelle</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Assistant Evenementiel</h3>
+                        <p>Gestion d'evenements et support logistique pour diverses manifestations.</p>
+                        <ul>
+                            <li>Confection et montage de materiels decoratifs</li>
+                            <li>Gestion des stocks</li>
+                            <li>Photographie et publication sur les reseaux sociaux</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Assistant Magasinier</h3>
+                        <p>Gestion des stocks de produits pharmaceutiques et organisation du magasin.</p>
+                        <ul>
+                            <li>Gestion des stocks sur le logiciel Pharmaxiel</li>
+                            <li>Exposition et rangement des produits</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Me contacter</h2>
+            <p class="section-subtitle">N'hesitez pas a me contacter pour toute question, opportunite de stage ou projet.</p>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:acachaelie@gmail.com">acachaelie@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <div>
+                            <h4>Telephone</h4>
+                            <a href="tel:+33681334580">+33 6 81 33 45 80</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Villeurbanne, France</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <a href="https://www.linkedin.com/in/elie-acacha" target="_blank" rel="noopener">linkedin.com/in/elie-acacha</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required placeholder="Votre nom">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Sujet</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Sujet du message">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Votre message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
                 </form>
             </div>
         </div>
-
     </section>
-    <script src="index.js"></script>
-    <footer>
-        <p>&copy; 2026 Elie ACACHA. Tous droits réservés.</p>
-        <p>Disponible pour un stage d'avril à juillet 2026</p>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Elie ACACHA. Tous droits reserves.</p>
+            <p>Disponible pour un stage d'avril a juillet 2026</p>
+        </div>
     </footer>
+
+    <script src="assets/script.js"></script>
 </body>
 </html>
