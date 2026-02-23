@@ -224,6 +224,7 @@ body.dark-mode .icon-moon {
    ============================================= */
 .section {
     padding: 100px 0;
+    background: linear-gradient(-160deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
 }
 
 .section-alt {
@@ -472,6 +473,28 @@ body.dark-mode .icon-moon {
     border-radius: 50%;
     background-color: var(--accent);
 }
+.cv-preview {
+    width: 50%;
+    height: 50%;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 2px solid var(--accent);
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.cv-image a {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.cv-preview:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+
+
 
 /* =============================================
    Skills Section
