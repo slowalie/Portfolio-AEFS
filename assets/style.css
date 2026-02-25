@@ -314,6 +314,17 @@ body.dark-mode .icon-moon {
     line-height: 1.1;
     margin-bottom: 12px;
     color: var(--text-primary);
+    color: var(--text-primary);
+    /* Ajout pour le curseur */
+    border-right: 3px solid var(--primary-color); /* Utilise ta couleur principale ici */
+    display: inline-block; /* Important pour que la bordure colle au texte */
+    padding-right: 5px;
+    animation: blink 0.7s infinite;
+}
+/* Animation du curseur qui clignote */
+@keyframes blink {
+    0%, 100% { border-color: transparent }
+    50% { border-color: var(--primary-color) }
 }
 
 .hero-title {

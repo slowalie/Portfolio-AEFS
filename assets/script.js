@@ -115,3 +115,45 @@ contactForm.addEventListener('submit', function (e) {
 
     window.location.href = mailtoLink;
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    const textElement = document.getElementById('typewriter-name');
+    const name = "Elie ACACHA";
+    const speed = 150;
+    let index = 0;
+    let isTyping = false; // Empêche de lancer plusieurs animations en même temps
+
+    function typeEffect() {
+        if (index < name.length) {
+            isTyping = true;
+            textElement.textContent += name.charAt(index);
+            index++;
+            setTimeout(typeEffect, speed);
+        } else {
+            isTyping = false;
+            // Optionnel : Arrête le curseur après 3s
+            setTimeout(() => {
+                if (!isTyping) textElement.style.borderRight = "none";
+            }, 3000);
+        }
+    }
+
+    function resetAndType() {
+        if (isTyping) return; // Ne fait rien si l'animation est déjà en cours
+        
+        // Réinitialisation
+        index = 0;
+        textElement.textContent = "";
+        textElement.style.borderRight = "2px solid orange"; // Rétablit le curseur
+        typeEffect();
+    }
+
+    // 1. Lancement au chargement
+    typeEffect();
+
+    // 2. Lancement au clic
+    textElement.addEventListener('click', resetAndType);
+    
+    // Optionnel : Changer le curseur pour indiquer que c'est cliquable
+    textElement.style.cursor = "pointer";
+});
