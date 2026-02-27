@@ -113,12 +113,21 @@ img {
     font-weight: 700;
     color: var(--text-primary);
     text-decoration: none;
+    display: flex;
+    align-items: center;
+
 }
 
 .nav-logo span {
     color: var(--accent);
+    margin-left: 6px;
 }
 
+.nav-logo-icon {
+    width: 55px;
+    height: 55px;
+    
+}
 .nav-links {
     display: flex;
     gap: 8px;
